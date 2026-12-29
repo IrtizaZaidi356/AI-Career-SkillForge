@@ -1,0 +1,294 @@
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  background: #0b1020;
+}
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  padding: 28px 18px;
+  background: #10182b;
+  border-right: 1px solid #263047;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 8px 36px;
+}
+
+.brand-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #4389ff, #8059e8);
+  font-weight: 800;
+}
+
+.brand h2 {
+  font-size: 16px;
+  margin: 0 0 4px;
+}
+
+.brand span,
+.sidebar-footer {
+  color: #8c9bb5;
+  font-size: 11px;
+}
+
+.navigation {
+  display: grid;
+  gap: 8px;
+}
+
+.nav-item {
+  padding: 13px 12px;
+  border-radius: 9px;
+  color: #94a3ba;
+  font-size: 13px;
+}
+
+.nav-item.active {
+  color: #ffffff;
+  background: #223454;
+  border: 1px solid #345483;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  padding: 15px 8px 0;
+}
+
+.online-dot,
+.status-dot {
+  width: 9px;
+  height: 9px;
+  display: inline-block;
+  border-radius: 50%;
+  background: #36ce91;
+}
+
+.sidebar-footer .online-dot {
+  margin-right: 8px;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  max-width: 1450px;
+  margin: 0 auto;
+  padding: 42px 48px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 32px;
+}
+
+.eyebrow,
+.hero-label {
+  color: #76a7ff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.topbar h1 {
+  margin: 12px 0 8px;
+  font-size: 29px;
+}
+
+.topbar p,
+.section-heading p {
+  color: #91a0b8;
+  font-size: 13px;
+}
+
+.version-tag {
+  padding: 9px 12px;
+  color: #afc5ff;
+  background: #172746;
+  border-radius: 8px;
+  font-size: 11px;
+}
+
+.hero {
+  padding: 42px;
+  border: 1px solid #31466e;
+  border-radius: 17px;
+  background: linear-gradient(120deg, #172d51, #21213e);
+}
+
+.hero h2 {
+  max-width: 620px;
+  margin: 17px 0 12px;
+  font-size: clamp(27px, 4vw, 42px);
+  line-height: 1.2;
+}
+
+.hero h2 span {
+  color: #79aaff;
+}
+
+.hero p {
+  max-width: 600px;
+  color: #b5c3dc;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.hero-note {
+  margin-top: 24px;
+  color: #c6d6f2;
+  font-size: 12px;
+}
+
+.hero-note .online-dot {
+  margin-right: 8px;
+}
+
+.section-heading {
+  margin: 34px 0 18px;
+}
+
+.section-heading h2,
+.connection-panel h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.module-card {
+  padding: 23px;
+  border: 1px solid #283650;
+  border-radius: 13px;
+  background: #121b2f;
+}
+
+.module-number {
+  color: #79aaff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.module-card h3 {
+  margin: 14px 0 9px;
+  font-size: 16px;
+}
+
+.module-card p {
+  min-height: 44px;
+  color: #9baac2;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.module-status {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 7px 9px;
+  border-radius: 6px;
+  color: #a8c8ff;
+  background: #1c304f;
+  font-size: 10px;
+}
+
+.connection-panel {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  padding: 21px;
+  margin-top: 25px;
+  border: 1px solid #293750;
+  border-radius: 12px;
+  background: #121b2f;
+}
+
+.connection-panel p,
+.connection-status span:last-child {
+  color: #91a0b8;
+  font-size: 11px;
+}
+
+.connection-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.connection-status strong,
+.connection-status span:last-child {
+  display: block;
+}
+
+.status-dot {
+  flex-shrink: 0;
+}
+
+.status-dot.error {
+  background: #ff687b;
+}
+
+.status-dot.pending {
+  background: #e8ba4d;
+}
+
+.footer {
+  padding: 30px 0 0;
+  color: #718099;
+  text-align: center;
+  font-size: 11px;
+}
+
+@media (max-width: 850px) {
+  .sidebar {
+    width: 190px;
+  }
+
+  .main-content {
+    padding: 30px 22px;
+  }
+}
+
+@media (max-width: 620px) {
+  .sidebar {
+    display: none;
+  }
+
+  .main-content {
+    padding: 25px 16px;
+  }
+
+  .module-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 25px;
+  }
+
+  .topbar h1 {
+    font-size: 23px;
+  }
+}
