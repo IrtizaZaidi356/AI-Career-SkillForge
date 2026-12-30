@@ -10,10 +10,11 @@ class Settings(BaseSettings):
 
     frontend_url: str = "http://localhost:5173"
 
-    database_url: str = (
-        "postgresql+psycopg://skillforge_app:"
-        "admin!123@127.0.0.1:5432/ai_career_skillforge"
-    )
+    database_url: str
+
+    jwt_secret_key: str
+    jwt_algorithm: str = "HS256"
+    access_token_expire_minutes: int = 30
 
     ollama_base_url: str = "http://localhost:11434"
     ollama_model: str = "qwen3:4b"
